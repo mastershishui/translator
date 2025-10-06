@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pinoy Translator - Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+  <!-- Back Button -->
+  <button class="back-btn" onclick="goBack()">←</button>
+
+  <!-- Logo -->
+  <img src="logo.png" alt="Pinoy Translator Logo" class="logo-login">
+
+  <!-- Login Form -->
+  <div class="login-container">
+    <label for="email"><b>Email:</b></label><br>
+    <input type="email" id="email" placeholder="Enter email"><br><br>
+
+    <label for="password"><b>Password:</b></label><br>
+    <input type="password" id="password" placeholder="Enter password"><br><br>
+
+    <a href="forgot-pass.html" class="forgot">Forgot Password? Click here!</a>
+<br><br>
+
+    <button class="login-btn" onclick="loginUser()">LOG IN</button>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

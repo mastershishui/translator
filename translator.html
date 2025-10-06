@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinoy Translator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="translator-body">
+
+<!-- Top Bar -->
+<div class="top-bar">
+    <button class="menu-btn">☰</button> <!-- Menu button -->
+    <div class="logo-wrapper">
+        <img src="logo.png" alt="Pinoy Translator Logo" class="logo-translator">
+    </div>
+</div>
+
+
+<!-- Translator Container -->
+<div class="translator-container">
+
+    <!-- Input Language -->
+    <div class="section">
+        <select class="lang-select">
+            <option>English</option>
+            <option>Tagalog</option>
+            <option>Bisaya</option>
+        </select>
+        <textarea placeholder="Type here..."></textarea>
+        <button class="mic-btn">🎤</button>
+    </div>
+
+    <!-- Output Language -->
+    <div class="section">
+        <select class="lang-select">
+            <option>Bisaya</option>
+            <option>Tagalog</option>
+            <option>English</option>
+        </select>
+        <textarea readonly placeholder="Translation"></textarea>
+        <button class="speak-btn">🔊</button>
+    </div>
+
+</div>
+
+<script type="module" src="script.js"></script>
+    
+
+</body>
+</html>
